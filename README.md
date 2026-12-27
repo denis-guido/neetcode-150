@@ -2,7 +2,7 @@
 
 My Java solutions to the [NeetCode 150](https://neetcode.io/practice) problems, in the same order as the official list. Each problem has its own folder with the code and short notes.
 
-**Progress: 0 / 150 solved**
+**Progress: 1 / 150 solved**
 
 The number of each problem is its position in the NeetCode 150 list, not its LeetCode number.
 
@@ -10,7 +10,7 @@ The number of each problem is its position in the NeetCode 150 list, not its Lee
 
 | # | Problem | Difficulty | Solution | Time | Space |
 |---|---|---|---|---|---|
-| 001 | Contains Duplicate | Easy | Pending | - | - |
+| 001 | Contains Duplicate | Easy | [Java](01-arrays-and-hashing/001-contains-duplicate/Solution.java) | O(n) | O(n) |
 | 002 | Valid Anagram | Easy | Pending | - | - |
 | 003 | Two Sum | Easy | Pending | - | - |
 | 004 | Group Anagrams | Medium | Pending | - | - |
